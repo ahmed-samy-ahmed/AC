@@ -1,0 +1,90 @@
+body{
+    height: 2000px;
+}
+
+h1{
+    color: blue;
+    background-color: antiquewhite;
+    position: relative;
+}
+
+
+/*  Pseudo Elements */
+h1::after{
+    content: "";
+    width: 100%;
+    height: 10px;
+    background-color: red;
+    position: absolute;
+    top: 0px;
+    right: 0;
+}
+
+.par{
+    font-size: 20px;
+    color: green;
+}
+
+.par::first-letter{
+    color: red;
+    font-size: 30px;
+    text-decoration: underline double;
+    background-color: violet;
+}
+
+.par::first-line{
+    color: blue;
+    font-size: 30px;
+    text-decoration: underline double;
+    background-color: violet;
+}
+
+.par::selection{
+    background-color: tomato;
+    color: black;
+}
+
+input::placeholder{
+    color: rgba(255, 0, 0, 0.271);
+    font-size: 15px;
+    font-weight: 900;
+}
+
+/*  Pseudo Classes          hover- focus */
+
+input:focus{
+    background-color: violet;
+}
+
+button:active{
+    background-color: teal;
+    color: aliceblue;
+}
+
+.flex:link{
+    color: green;
+}
+
+.flex:visited{
+    color: red;
+}
+
+input:read-only{
+    background-color: yellowgreen;
+}
+
+input:disabled{
+    background-color: gray;
+}
+
+input:required{
+    background-color: red;
+}
+
+input:invalid{
+    background-color: blue;
+}
+
+input:valid{
+    background-color: green;
+}

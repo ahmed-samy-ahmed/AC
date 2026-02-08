@@ -1,0 +1,39 @@
+
+.main{
+    color: bisque;
+    background-color: rgb(3, 3, 64);
+    text-align: justify;
+    padding: 20px;
+    margin: 30px;
+}
+
+.child{
+    color: brown;
+    background-color: beige;
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.mmm{
+    background-color: black;
+}
+
+
+div{
+    background-color: tomato;
+}
+
+.hidden{
+    display: none;
+}
+
+
+#up{
+     width:70px ;
+     height: 40px;
+     background-color: red;
+     position: fixed;
+     right: 20px;
+     bottom: 10px;
+     display: none;
+}

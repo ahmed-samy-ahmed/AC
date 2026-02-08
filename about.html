@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="أكبر مركز تدريب فى العالم">
+    <meta name="keywords" content="course , html , frontend , css , full stack">
+    <meta name="author" content="ahmed samy"> 
+    <title>الصفحة الرئيسية </title>   <!--  عنوان لصفحة الويب -->
+    <link rel="stylesheet" href="CSS/about.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+
+
+
+
+    <style>
+        h2{               /* باسم التاج    بدون اى علامات*/
+            color: #a0522d;
+        }
+
+        form{
+            color: blue;
+        }
+
+        .ahmed{              /* باسم الكلاس          لازم تبدأ  .  */
+            color: red;
+        }
+
+        #american{          /*  باسم ال id     #    */
+            color: orchid;
+        }
+
+    </style>
+
+    <!-- 
+        CSS  =>   Cascade Style Sheet
+
+        - inline     بكتب الاستايل داخل التاج    <h1 style=''>   </h1>
+        - internal   <style>          بكتب الكود داخل ملف ال html
+
+                     </style>
+        - external   بكتب الكود فى ملف منفصل عن ال html ولازم يتربط بينهم
+    
+    
+    -->
+
+    
+</head>
+<body dir="ltr" >
+    <a href="#tbl" class="link"> Goto </a>
+
+    <!-- headings   العناوين   1...6-->
+         Front End
+    <h1 style="color:green ; " > Front End  </h1>
+
+    <h2 class="x"> Front End  </h2>  ahmed 
+    <h2> Front End  </h2>
+    <h2 class="ahmed"> Front End  </h2>
+    <h2> Front End  </h2>
+    <h2 id="american"> Front End  </h2>
+    <h2> Front End  </h2>
+    <h2> Front End  </h2>
+    <img src="images/FxJM.gif" class="logo">
+
+    <font size="7">ssssssss</font>
+    <i>bbbbbbb</i>
+
+    <h3 class="ahmed"> Front End  </h3>
+    <h4 style="color: rgb(195, 194, 203);"> Front End  </h4>
+
+    <form action="index.html" method="post">
+        <label> Username: </label> <input type="text" placeholder="enter your name" required name="user"> * <br>  <!-- Textbox -->
+        <label> Address</label> <input type="text" placeholder="أدخل عنوانك" value="cairo" readonly name="add"><br>
+        <label> Email Address</label> <input type="email" placeholder="أدخل البريد الالكترونى" name="email"><br>
+        <label> password</label> <input type="password" placeholder="أدخل كلمة المرور" disabled name="pass"><br>
+        <label> age: </label> <input type="number" min="18" max="60" step="3" placeholder="أدخل العمر "><br>
+        <label> CV: </label> <input type="file"><br>
+        <label> Color: </label> <input type="color" name="color"><br>
+        <label> Date: </label> <input type="datetime-local"><br>
+        <label> Date: </label> <input type="date"><br>
+        <label> Time: </label> <input type="time"><br>
+        <textarea  cols="40" rows="5" maxlength="10"></textarea><br><br>
+
+        <input type="radio" name="gender" id="m" checked> <label for="m"> Male </label> <br>
+        <input type="radio" name="gender" id="f"> <label for="f"> Female </label> <br>
+        <br>
+
+        Favorite Colors: <br>
+        <input type="checkbox" name="col"> <label> Red </label>
+        <input type="checkbox" name="col"> <label> Blue </label>
+        <input type="checkbox" name="col"> <label> Green </label>
+        <input type="checkbox" name="col"> <label> Gray </label>
+        <input type="checkbox" name="col"> <label> Yellow </label>
+        <br>
+
+        <select multiple size="10">
+            <optgroup label="Frontend">
+                <option> HTML </option>
+                <option> CSS </option>
+                <option selected> JS </option>
+                <option> React </option>
+                <option> Bootstrap </option>
+            </optgroup>
+            <optgroup label="Backend">
+                <option> MySQL </option>
+                <option> PHP </option>
+                <option> Laravel </option>
+            </optgroup>
+        </select>
+
+        <br>
+
+        <input list="front" placeholder="ابحث عن الكورس">
+        <datalist id="front">
+                <option> HTML </option>
+                <option> CSS </option>
+                <option selected> JS </option>
+                <option> React </option>
+                <option> Bootstrap </option>
+        </datalist>
+
+               <br><br>
+        <input type="submit" value="ارسال">     <!--  ارسال البيانات الى صفحة أخرى-->
+        <input type="reset" value="مسح البيانات">      <!-- مسح البيانات من على الفورم -->
+        <input type="button" value="Save">
+    </form>
+
+    <h2> Welcome CSS </h2>
+
+    <!-- للانتقال الى صفحة اخرى فى نفس المشروع  -->
+    <!-- <a href="index.html" target="_blank" title="Front end Course"> click here </a> -->
+
+    <!-- للانتقال لصفحة من موقع خارجى -->
+    <!-- <a href="https://www.google.com/?zx=1760453811880&no_sw_cr=1" target="_blank" title="Front end Course"> جوجل </a> -->
+
+    <!--للانتقال لجز آخر فى نفس الصفحة   -->
+    <!-- <a href="#AC" > click here </a> -->
+    
+    <!-- لتحميل ملفات  -->
+    <a href="Files/Book1.xlsx" > <h1> Download </h1> </a>
+
+
+    <a href="Files/Quiz (1).pdf"> <img src="images/images.jpg" > </a>
+
+
+    <br>
+
+
+    <ul type="square">
+        <li> ahmed </li>
+        <li> Mohamed </li>
+        <li class="private"> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+    </ul>
+
+    <ol type="1" >
+        <li> Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto illo itaque eum! Dolore tenetur ea quod consequuntur, autem quae minus. Obcaecati perspiciatis tenetur mollitia fuga, rem dolorem ut laboriosam? Veritatis dolore eligendi distinctio, consequatur in tempora perspiciatis! Repellat nesciunt itaque fugit ex fuga dolorem ipsum saepe similique alias est dignissimos facilis et inventore totam molestias, sunt maxime repellendus nulla reiciendis ducimus nisi quaerat ullam amet sit? Corrupti molestiae magni doloremque accusantium numquam vitae temporibus? Asperiores, dolor enim ducimus quisquam natus nulla. Repudiandae rem, hic optio quisquam adipisci illum laboriosam voluptatem rerum, nobis expedita iure sapiente eos tempora ab tenetur eius quidem? Dolorum obcaecati ipsam soluta perspiciatis eaque ratione doloremque. Repudiandae voluptatem animi quibusdam impedit, accusantium ipsam magnam labore, unde voluptate quos, cum quam. Dolore sit ipsum aut! Nostrum ipsum illo pariatur blanditiis voluptas iure eaque unde in repudiandae, fugiat voluptatem nihil! Eum maiores a neque corporis deserunt illo ratione fugit, voluptas velit nam nihil ad placeat dolores exercitationem consectetur alias hic. Beatae minus incidunt dolorum maxime. Aliquam odit assumenda a similique asperiores, cum eos adipisci vel ex minima blanditiis! Vero, animi. Consectetur, dolorum provident repellendus quod delectus ratione modi minus sequi harum ducimus assumenda ipsam, quibusdam atque nihil laborum odit? </li>
+        <li> Lorem ipsum dolor sit amet consectetur adipisicing elit. Et velit sint ipsa! Architecto repudiandae culpa est eveniet reiciendis officia incidunt autem deleniti commodi asperiores obcaecati ad voluptatibus cupiditate dolorem veritatis explicabo dolore ea facilis exercitationem, ipsum quos illo natus mollitia? Ea eaque veritatis inventore ipsum. Eum eligendi iure delectus eos voluptate excepturi facilis pariatur inventore! Cum quas voluptate impedit beatae quidem vitae reiciendis deleniti? Ipsa cum sed aut ullam. Id culpa, recusandae, dicta beatae iure voluptatibus obcaecati quo quas sint ipsum vel illum quisquam molestiae! Eveniet laboriosam corrupti at! Reprehenderit quisquam ad optio aperiam, voluptates odit odio, id mollitia sit dolore ut ipsam explicabo exercitationem cupiditate consectetur? Necessitatibus distinctio, ipsa omnis optio laudantium, rem atque, explicabo culpa nostrum ipsam molestiae accusamus magni non adipisci ex quae vero odit? Officiis, quam id. Rerum nemo optio non doloremque rem reprehenderit? Ad, quis! </li>
+        <li> Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta placeat veritatis provident in est sequi facere natus iste sint tenetur! Eius laboriosam accusamus alias labore et veritatis ducimus minima perspiciatis, debitis magnam beatae quod hic nam quasi distinctio consequatur aspernatur inventore unde voluptates. Quis corporis quia accusamus ullam debitis possimus, rem tempora est, consequatur nostrum nulla nobis modi maiores quo mollitia! Sint, sequi. Non, iure voluptate. Assumenda tenetur sunt labore! Labore similique natus praesentium consequuntur modi quam voluptatum nobis beatae? Perferendis quos quod repudiandae pariatur soluta laborum quibusdam ullam obcaecati, esse, delectus dolorum. Voluptatem magnam odio laudantium exercitationem est, architecto provident expedita eligendi et adipisci velit reprehenderit quis iste delectus. Eius mollitia illum quo odio harum facilis magni, quia, inventore, error repellat nesciunt at laudantium laboriosam eum beatae rerum natus. Beatae aut necessitatibus in itaque nisi atque at nesciunt dolores sed eveniet, doloribus ipsa ipsum. Illo, deserunt rem. Dolor cupiditate commodi eligendi iure exercitationem fugiat. Reprehenderit nostrum magni repellendus quidem. </li>
+        <li> <img src="images/images.jpg"> </li>
+        <li> <img src="images/images.jpg"> </li>
+        <li> <img src="images/images.jpg"> </li>
+        <li> <img src="images/images.jpg"> </li>
+        <li> <a href="aaaa"> Goooo </a> </li>
+        <li> <a href="aaaa"> Goooo </a> </li>
+        <li> <a href="aaaa"> Goooo </a> </li>
+        <li> <a href="aaaa"> Goooo </a> </li>
+        <li> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+        <li> Omar </li>
+    </ol>
+
+    <dl>
+        <dt> HTML </dt>
+        <dd> Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor minus tempore laborum est, vero officiis obcaecati molestias! Esse, non perferendis.</dd>
+        <dt> CSS </dt>
+        <dd> Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor minus tempore laborum est, vero officiis obcaecati molestias! Esse, non perferendis.</dd>
+        <dt> Js </dt>
+        <dd> Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor minus tempore laborum est, vero officiis obcaecati molestias! Esse, non perferendis.</dd>
+        
+    </dl>
+
+    <table border="3" width="400" height="150" bgcolor="green" id="tbl">
+        <tr>
+            <th> id </th>
+            <th> Name </th>
+            <th> Salary </td>
+            <th> Address </th>
+            <th rowspan="3"> aaaaaaaa </th>
+        </tr>
+        <tr bgcolor="blue">
+            <td> 1 </td>
+            <td> ahmed  </td>
+            <td> 9000 </td>
+            <td> Mansoura </td>
+        </tr>
+        <tr>
+            <td> 2 </td>
+            <td> ali  </td>
+            <td> 8000 </td>
+            <td> Cairo </td>
+        </tr>
+        <tr>
+            <td> 3 </td>
+            <td> ibrahem  </td>
+            <td> 10000 </td>
+            <td> Alex </td>
+        </tr>
+    </table>
+
+
+
+
+    <table border="1" class="ahmed">
+        
+
+        <tbody>
+            <tr>
+            <td> 1 </td>
+            <td> ahmed  </td>
+            <td> 9000 </td>
+            <td> Mansoura </td>
+        </tr>
+        <tr>
+            <td> 2 </td>
+            <td> ali  </td>
+            <td> 8000 </td>
+            <td> Cairo </td>
+        </tr>
+        <tr>
+            <td> 3 </td>
+            <td> ibrahem  </td>
+            <td> 10000 </td>
+            <td> Alex </td>
+        </tr>
+        </tbody>
+        <tfoot>
+        <tr>
+            <td> Total </td>
+            <td colspan="3" align="center"> 27000</td>
+        </tr>
+        </tfoot>
+
+        <thead>
+            <tr>
+            <th> id </th>
+            <th> Name </th>
+            <th> Salary </td>
+            <th> Address </th>
+            <th rowspan="5"> Action </th>
+        </tr>
+        </thead>
+    </table>
+
+
+    <h5> Front End  </h5>
+    <h6> Front End  </h6>
+    <img src="images/FxJM.gif">
+        <b> ahmed </b>    <!--  Bold  تقيل -->
+        <strong> ahmed </strong>    <!--  Bold  تقيل -->
+        <i> ahmed </i>    <!--  italic  مائل -->
+        <em> ahmed </em>    <!--  emphasis  مائل -->
+        <u> ahmed </u>    <!--  underline  خط تحت النص -->
+        <del> ahmed </del>    <!--  deleted  خط من نص الكلام -->
+        1<sup>st</sup>   <!--  superscript  النص مرتفع عن السطر-->
+        H<sub>2</sub>O   <!--  subscript  النص منخفض عن السطر-->
+
+        <font color="dfgfdg" size="7" face="Algerian"> ahmed </font>
+
+        <font color="red" size="6"><b><i><u> American </u></i></b></font>
+
+    <h1> Title New </h1>
+    السعر قبل الخصم <del> 1000 </del>  <br>    السعر بعد الخصم 800
+    Lorem ipsum dolor sit amet <strong>consectetur</strong> adipisicing elit. Odio ex suscipit nobis, unde ipsa sapiente sequi officiis ipsam perferendis voluptas porro natus sit placeat, similique nisi dolores at adipisci ab in enim explicabo fugiat tempore vitae. Vero nulla ex, quibusdam facilis consequuntur sequi non eos itaque et delectus debitis. Officiis non tenetur voluptatem aut quibusdam? Fuga perferendis error atque eius impedit eligendi perspiciatis laborum dolorum cumque, quae laboriosam ullam ducimus molestiae magni nostrum, voluptates aperiam vel optio ut libero distinctio? Veniam odio eaque fugiat recusandae omnis praesentium temporibus nobis, sunt, fuga distinctio veritatis asperiores, deleniti perspiciatis debitis. Fuga impedit aut perspiciatis est necessitatibus assumenda quasi harum voluptatem reiciendis natus ab quibusdam eos explicabo, eius itaque, ut sint. Porro, mollitia. Quibusdam voluptate nemo quis, aut, dolorem quas eius tenetur molestias, magnam dolores velit neque voluptates. Ab eligendi vel eveniet sapiente aut soluta illum repellendus. Nihil nostrum ut fuga distinctio iure fugit exercitationem unde hic, explicabo sunt eaque dolorum vitae aut facere voluptate asperiores et ipsum saepe enim fugiat alias. Doloremque praesentium eos libero rem natus repellendus quam, vitae, deserunt nemo laudantium ipsam. Quisquam praesentium perferendis tenetur rem minima, maiores, repellendus sit adipisci recusandae dolorem ducimus labore! Voluptas fuga repellat est odit maiores, rem nulla ut dolorum sapiente ipsa fugit odio, repudiandae dignissimos atque maxime quod aperiam blanditiis repellendus deleniti amet labore beatae ad alias. Inventore magnam neque velit sint accusamus aperiam necessitatibus molestias quod, eum id expedita nisi pariatur atque sequi, laudantium optio veniam est officia qui autem vel numquam labore quia perspiciatis! Ipsum quas numquam eaque porro in cupiditate impedit, officia expedita molestias error non fugiat nostrum saepe enim mollitia accusantium reprehenderit at exercitationem. Corporis nesciunt molestias quam saepe similique magni accusamus laborum sit debitis nulla quia ad exercitationem, ducimus ipsum alias velit officiis praesentium. Molestias culpa ullam a aut? Optio itaque quas consequuntur cupiditate sit eius at asperiores aspernatur nobis voluptatem, ducimus totam! Porro tenetur magnam, dignissimos maiores dolorum quam consequuntur suscipit fugiat temporibus, delectus, ratione sequi obcaecati praesentium corrupti rem quibusdam cum unde. Nulla dignissimos molestiae ipsa. Corporis, vel earum. Sint ut magnam accusamus quos cum quae debitis ipsam quasi similique exercitationem, voluptatibus id libero optio commodi earum magni voluptas minus doloremque accusantium, inventore voluptatum nobis. Tempora qui eligendi temporibus nobis accusantium vero? Eos harum iste quia odit, tempore unde, quasi odio illum deleniti laborum quae facere! Aspernatur ea tempora quisquam, voluptas quam amet itaque dolorum commodi voluptates doloremque aperiam accusamus a numquam vel dolore velit voluptate rem alias nemo mollitia provident adipisci cum cupiditate perspiciatis! Dolorum sunt omnis sequi voluptatum corporis, excepturi, sed beatae tempora soluta, nulla unde optio nostrum earum. Distinctio tempore hic veritatis impedit earum laborum, incidunt animi adipisci. Maxime iure error quas cupiditate debitis deserunt veritatis provident incidunt officia expedita illo distinctio, voluptatem eaque, facere ipsum quisquam architecto eius nam doloremque laudantium deleniti praesentium repudiandae iste. Pariatur veniam aliquam quas, inventore velit voluptas rem! Accusamus, ex in? Aspernatur perferendis, deleniti cumque voluptas omnis veritatis, ipsum fuga dolorem blanditiis cupiditate quod reprehenderit alias, similique earum?
+    
+    ahmed
+    <br>
+
+
+    <!-- اضافة صورة -->
+    <img  src="images/beautiful-natural-image-1844362_960_720 (1).jpg" width="30%" height="300" title="natural" alt="treeeees"> 
+    
+    <!-- اضافة فيديو -->
+                                <!-- صورة غلاف  / تكرار بعد الانتهاء / تشغيل تلقائى  / غلق الصوت / العرض / ازرار التحكم -->
+    <video src="video/flutter.mp4" controls width="600" muted autoplay loop poster="images/beautiful-natural-image-1844362_960_720 (1).jpg"> </video>
+
+    <video controls width="200" height="200" muted loop>
+        <source src="video/flutter.mp4">
+        <source src="video/flutter.avi">
+        <source src="video/flutter.flv">
+    </video>
+
+
+    <!-- اضافة ملف صوت -->
+
+    <audio src="sounds/53gp29hm.mp3" controls loop muted autoplay></audio>
+
+    <audio controls loop>
+        <source src="sounds/53gp29hm.mp3">
+        <source src="sounds/53gp29hm.wav">
+        <source src="sounds/53gp29hm.flac">
+    </audio>
+
+    <!-- paragraph -->
+    <p id="AC"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque quod, labore ipsam reprehenderit est quae quas ab numquam tenetur modi repellat natus! Nostrum culpa deleniti quas neque dolor ad, quos vel animi officia sapiente. Beatae qui veritatis nobis, quae eos distinctio perspiciatis cum facilis quia. Quam ad reiciendis vel animi dicta perferendis facilis consequatur libero? Minus cum similique corporis voluptas cupiditate. Placeat qui quibusdam enim hic, eaque voluptate, numquam fugit perspiciatis exercitationem saepe eum aliquid suscipit doloremque rerum deleniti consectetur ex? Sed accusamus placeat, aliquid aspernatur iure veritatis atque voluptates, dignissimos quaerat mollitia commodi ullam eum quia ea. Esse, aliquid incidunt cumque mollitia sequi ipsum doloribus magni inventore fugit delectus. Earum maxime doloremque voluptatibus ullam explicabo error tempore quae! Qui ratione blanditiis ullam molestias assumenda nam obcaecati dolorem? Vel voluptatem, aliquam ducimus mollitia magnam possimus ipsum aliquid impedit omnis, eos repellat alias quos numquam cum in et libero molestias? Eveniet doloribus quis, deserunt deleniti doloremque eos quia et ad blanditiis vitae quisquam, commodi, illum mollitia voluptate! Expedita animi exercitationem commodi modi rerum alias necessitatibus, pariatur quibusdam. Sunt praesentium, omnis sed sequi alias vel dolore odit, mollitia nostrum cum ad quo dolor. Adipisci temporibus possimus aspernatur laboriosam facere atque alias nobis.</p>
+    <img src="images/images.jpg">
+    ahmed
+    <h4> Side Title </h4>
+    <span> Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eum error numquam accusamus eos ex quos delectus, nisi tempora fugiat fuga totam culpa, dolorem nam minus vitae sequi, dolores obcaecati quod nostrum animi quisquam. Ab consequuntur esse amet, aspernatur perferendis incidunt, repellat beatae maxime enim dolore officiis minus fugit corporis et adipisci officia est? Dolores quis suscipit magnam nemo distinctio possimus hic consequatur harum numquam asperiores quisquam sequi quasi, alias amet sapiente molestiae exercitationem eius architecto neque ratione aut repellendus atque iste? Quia ab eligendi pariatur repellat quae deleniti exercitationem asperiores, fuga nesciunt vitae molestiae consequatur in quos impedit rem vel quod saepe voluptates cumque. Eos ex commodi eveniet, vero aspernatur vel distinctio eum sint et, tempora culpa. Explicabo voluptates ex hic exercitationem perferendis voluptate ipsum dolorum animi natus, veniam sed ut reprehenderit, quia, officiis in aut. Placeat perferendis eius facilis eum ex, corrupti itaque quam soluta. Vero illo quaerat laboriosam qui optio laborum, earum hic consequatur eligendi ea mollitia quod? Harum eius fugit aspernatur voluptates similique culpa, nemo, atque illum at vero pariatur ex beatae maxime enim, incidunt voluptate impedit consequatur blanditiis soluta. Quisquam, nesciunt! Qui facere aspernatur hic. Ipsa molestias ut voluptates sequi tempora. Est repellendus eum sed commodi?</span>
+
+    american
+
+    <div class="main"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad necessitatibus veniam expedita provident quis ex, eaque qui vero. Expedita omnis nostrum tempore ratione minima itaque explicabo natus necessitatibus. Autem officiis natus ratione, alias dolorum repellendus totam ad quis labore ducimus optio earum consequuntur, voluptatum distinctio adipisci facere harum. Necessitatibus velit minima asperiores debitis quidem voluptas! Incidunt itaque autem officiis dolorem cupiditate voluptate commodi, suscipit doloribus similique impedit, voluptates alias quidem placeat id labore facere a cumque aspernatur dolore, reiciendis esse? Nesciunt atque in exercitationem minima, sit labore hic tempora repellendus repellat a quae. Quo blanditiis corrupti quia dignissimos earum autem architecto, iusto tenetur illo, odit eius sunt veritatis! Obcaecati error deleniti reprehenderit adipisci, quae sequi laudantium temporibus voluptates facere quisquam amet animi quibusdam, ea ipsum esse nam voluptatem impedit eaque magni? Dignissimos quasi aliquid quam obcaecati amet beatae tempora quaerat ipsa ea mollitia in fugiat, ipsum soluta, pariatur eum dolorum. Qui itaque, pariatur mollitia voluptatem nostrum quia veniam quam dolorem distinctio autem, eum quis officia, rerum veritatis perferendis. Voluptate numquam id consequatur. Nulla, error animi in ipsam tempora est qui maiores nihil totam deserunt ullam. Incidunt sint a aliquam non quis quos, numquam libero, ducimus optio vero sed eum consequuntur.</div>
+
+    <div>  </div>
+    <!-- block   /   inline    / inlineblock-->
+</body>
+</html>

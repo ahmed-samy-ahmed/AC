@@ -1,0 +1,14 @@
+nav{
+        background-color: blue;
+    }
+
+    .main{
+        width: 50%;
+
+    }
+    .main li{
+        background-color: rgb(65, 170, 255);
+        color: black;
+        display: block;
+        margin-bottom: 7px;
+    }

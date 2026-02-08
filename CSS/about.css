@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+:root{
+    --txtCol:pink ;
+    --size: 50px;
+    --font:"Momo Trust Display", sans-serif
+}
+
+/* *{
+    font-size: 60px;
+    margin: 0;
+    padding: 0;
+} */
+
+
+li{
+    color: var(--txtCol);
+    /* background-color: #a5c; */
+}
+
+.private{
+    /* color: rgb(63, 125, 1); */
+}
+
+h1{
+    background-color: var(--txtCol);
+    color: yellow;
+    font-size: var(--size);
+}
+
+body{
+    /* background-color: aqua; */
+    /* background-image: linear-gradient(to left , green , transparent , blue); */
+
+    /* background-image: radial-gradient( circle at center top,  green , var(--txtCol) , yellow ); */
+
+}
+
+form{
+    background-color: antiquewhite;
+    /* background-image: radial-gradient( at bottom left ,blue , gray); */
+
+    /* background-image: url('../images/background.gif'); */
+    background-repeat: no-repeat;
+    /* background-position: 150px 200px; */
+    background-size: 100% 100% ;
+    background-attachment: fixed;
+
+
+}
+
+.main{
+    background-image: url('../images/beautiful-natural-image-1844362_960_720\ \(1\).jpg');
+}
+
+.x{
+    color: blue;
+    font-size: 60px;
+    font-style: italic;
+    font-weight: 900;
+    text-decoration: underline dashed red;
+    cursor: pointer;
+    font-family: "Momo Trust Display", sans-serif;
+    background-color: wheat;
+    width: 60%;
+    height: 150px;
+    display: inline-block;
+}
+
+.link{
+    font-size: 40px;
+    color: red;
+    text-decoration: overline wavy blue;
+    cursor: auto;
+    font-family: "Titillium Web", sans-serif;
+}
+
+.logo{
+    width: 200px;
+    height: 300px;
+}
+

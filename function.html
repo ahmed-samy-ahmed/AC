@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/function.css">
+</head>
+<body >
+
+    <button id="stop" onclick="stop()"> Stop </button>
+    <h1 id="sec"></h1>
+    <h1 id="currtime"></h1>
+
+    <button id="up"> UP </button>
+
+    username: <input type="text" id="empName" onfocus="txtfocus()" onblur="txtblur()" onkeyup="chngTxt(event)">
+    <h1 id="txth1"></h1>
+    
+    age: <input type="text" id="empAge">
+    address: <input type="text" id="empAddress">
+    <br>
+    <input type="button" value="Add" onclick="addEmployee()" id="btnAdd">
+
+    <table border="1">
+        <thead>
+            <th> Employee Name </th>
+            <th> Employee Age </th>
+            <th> Employee Address </th>
+        </thead>
+        <tbody id="empData">
+            
+        </tbody>
+    </table>
+
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <input type="text" id="newname">
+    <button onclick="addItm()"> Add Item</button>
+    <div id="container">
+        <h1> Welcome </h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt velit quisquam sit, in possimus veritatis aliquid vero dolore tenetur atque, similique quidem accusantium est! Ex ea perferendis fuga quisquam aperiam!</p>
+    </div>
+
+    <input type="button" value="Style" onclick="chngStyle()">
+    <input type="button" value="ccccc" onclick="chngStyle1()">
+    <p id="par1" ondblclick="msg()"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla, iste officiis ipsum neque magnam ducimus saepe aliquam beatae accusantium blanditiis pariatur molestiae excepturi eum ullam. Beatae omnis ducimus cum distinctio rem, ad, suscipit sapiente quia repellat, odio ab. Atque quo, reprehenderit natus labore placeat odit perferendis voluptatibus accusantium ex. Accusantium nisi sed tempore sequi minima consequuntur temporibus voluptate? Quam perferendis magni neque quae provident, impedit eaque itaque exercitationem hic eligendi, possimus totam nesciunt asperiores illo doloremque! Obcaecati, repellendus quaerat labore quibusdam consequatur saepe, enim cumque suscipit tenetur, odit soluta quidem. Expedita nobis excepturi minus tenetur perferendis, esse id consequuntur nostrum.</p>
+    <br><br><br>
+
+    <button onclick="theme('red' , 'white')"> Red </button>
+    <button onclick="theme('blue' , 'yellow')"> blue </button>
+    <button onclick="theme('green' , 'white')"> green </button>
+
+    <br><br><br>
+    Username: <input type="text" class="user" id="username2" >
+    <input type="button" value="MSG" onclick="msg()">
+
+    <br>
+
+    Degree: <input type="text" id="degree">
+    <input type="button" value="النتيجة" onclick="showResult()">
+    <h1 id="res"></h1>
+
+    <input type="button" value="Background" onclick="back()">
+
+<br><br><br>
+    <input type="button" value="Change" onclick="chng()">
+
+    <img src="images/download (1).jpeg">
+
+    <img src="images/download (4).jpeg" >
+
+    <img src="images/FxJM.gif">
+
+
+    <br><br><br>
+    username: <input type="text" id="username"> <br>
+    password: <input type="password" id="password"> <br>
+    <input type="button" value="Login" onclick="login()">
+    <h3 id="errMsg"></h3>
+
+
+    <br><br><br>
+    <input type="button" value="Show1" onclick="show('ahmed')">
+    <input type="button" value="Show2" onclick="show('mohamed')">
+    <input type="button" value="Show3" onclick="show('amr')">
+    <input type="button" value="Show4" onclick="show('ali')"  id="username">
+    <p class="user" id="par2"> 
+        Lorem ipsum dolor, sit amet 
+        consectetur adipisicing elit. Unde, dolore.
+        <span> Ahmed </span>
+    </p>
+
+    <div id="res1"> </div>
+    <input type="text" id="res2">
+
+    <script src="js/function.js"></script>
+</body>
+</html>
